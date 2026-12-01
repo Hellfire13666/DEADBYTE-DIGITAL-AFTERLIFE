@@ -19,6 +19,40 @@
                  // DIGITAL AFTERLIFE //
 ```
 
+## Guest quick start | Windows (WSL) and Ubuntu Linux
+
+Windows 10/11: use Ubuntu in WSL, not native PowerShell for the Linux installer. If WSL is not installed, open administrator PowerShell and run `wsl --install -d Ubuntu`. Restart if prompted, complete Ubuntu setup, then open Ubuntu. Native Windows Python installation has not been verified.
+
+In Ubuntu or Debian, install Git and Python if missing: `sudo apt update && sudo apt install -y git python3`.
+
+**One paste (fresh installation, in Ubuntu/Linux):**
+
+```bash
+git clone https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE.git && (cd DEADBYTE-DIGITAL-AFTERLIFE && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+**Start:**
+
+```bash
+deadbyte
+```
+
+If a new terminal cannot find the command, run `export PATH="$HOME/.local/bin:$PATH"` in that terminal. The installer deliberately stops if existing application or vault files are present. Do not delete previous research to force installation.
+
+### Five beginner recipes
+
+Each recipe starts the same program. Select the indicated switch and enter the suggested input at its prompt. The existing menu documentation identifies these workflows; provider availability varies. These recipes do not request an extra terminal transcript. DEADBYTE may save its own research sessions locally.
+
+| Recipe | Switch | Example input | Purpose |
+| --- | --- | --- | --- |
+| 01 | 01 | 1906 San Francisco earthquake | Historical archive records |
+| 02 | 02 | Astronomy | Library books and authors |
+| 03 | 03 | National parks | Library of Congress collections |
+| 04 | 05 | Astronomy | Public-domain ebook discovery |
+| 05 | 14 | 1980 storms of america | Historical NOAA storm records |
+
+Copy `deadbyte` for each recipe. Use switch 12 to review saved sessions, switch 13 for provider notes and 00 to exit. See the full 20 recipes below for more options. The WSL procedure and new combined command are documented from the existing installer, not independently tested on Windows. No separate versioned release ZIP is certified here.
+
 ## ☣ What is DEADBYTE?
 
 **DEADBYTE** is a local Python research terminal that brings historical records, library catalogs, public web archives, heritage media, newspaper records and historic storm-event data into a single Reaper Deck interface. Its private **DEAD VAULT** stores local research sessions without uploading them to the GitHub repository.
@@ -58,7 +92,7 @@ Research sessions live on the user's own machine, outside this GitHub source rep
 
 ## 🛠 Install on Linux
 
-**Copy all four commands** for a fresh Linux installation. The repository is currently private, so cloning requires GitHub account access.
+**Copy all four commands** for a fresh Linux installation. The repository is public; the source can be cloned without owner credentials.
 
 ```bash
 git clone https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE.git
@@ -302,7 +336,7 @@ guide="$HOME/.local/share/deadbyte/PROVIDER-FIELD-GUIDE.txt"; if [ -f "$guide" ]
 - **Software license:** [MIT](LICENSE), covering original code that can lawfully be licensed under MIT.
 - **Third-party media and content:** Subject to their own licenses, attribution and usage rules.
 - **Private data:** No saved DEAD VAULT sessions, personal paths, credentials or research backups are intentionally included.
-- **Release status:** Source snapshot and installer available in this private repository; no public release certified yet.
+- **Release status:** Source snapshot and installer available in this public repository; no separate versioned release certified yet.
 - **Recipes:** All 20 copy-ready commands and seven additional maintenance commands are embedded directly in this README. No HTML download is required to copy them on GitHub.
 
 Review [PRIVACY.md](PRIVACY.md), third-party artwork rights, and installation dependencies before any public distribution.

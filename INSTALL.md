@@ -8,11 +8,45 @@
 > **DIG UP THE PAST. RESURRECT THE RECORD.**  
 > One-word launch: `deadbyte`. No public hosting or browser automation required.
 
+## Guest quick start | Windows (WSL) and Ubuntu Linux
+
+Windows 10/11: use Ubuntu in WSL, not native PowerShell for the Linux installer. If WSL is not installed, open administrator PowerShell and run `wsl --install -d Ubuntu`. Restart if prompted, complete Ubuntu setup, then open Ubuntu. Native Windows Python installation has not been verified.
+
+In Ubuntu or Debian, install Git and Python if missing: `sudo apt update && sudo apt install -y git python3`.
+
+**One paste (fresh installation, in Ubuntu/Linux):**
+
+```bash
+git clone https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE.git && (cd DEADBYTE-DIGITAL-AFTERLIFE && sh install.sh) && export PATH="$HOME/.local/bin:$PATH"
+```
+
+**Start:**
+
+```bash
+deadbyte
+```
+
+If a new terminal cannot find the command, run `export PATH="$HOME/.local/bin:$PATH"` in that terminal. The installer deliberately stops if existing application or vault files are present. Do not delete previous research to force installation.
+
+### Five beginner recipes
+
+Each recipe starts the same program. Select the indicated switch and enter the suggested input at its prompt. The existing menu documentation identifies these workflows; provider availability varies. These recipes do not request an extra terminal transcript. DEADBYTE may save its own research sessions locally.
+
+| Recipe | Switch | Example input | Purpose |
+| --- | --- | --- | --- |
+| 01 | 01 | 1906 San Francisco earthquake | Historical archive records |
+| 02 | 02 | Astronomy | Library books and authors |
+| 03 | 03 | National parks | Library of Congress collections |
+| 04 | 05 | Astronomy | Public-domain ebook discovery |
+| 05 | 14 | 1980 storms of america | Historical NOAA storm records |
+
+Copy `deadbyte` for each recipe. Use switch 12 to review saved sessions, switch 13 for provider notes and 00 to exit. See the full 20 recipes in [README.md](README.md). The WSL procedure and new combined command are documented from the existing installer, not independently tested on Windows. No separate versioned release ZIP is certified here.
+
 ### ☣ Before installing
 
 - Linux with Python 3, Git, a POSIX-compatible `sh` and the `install` utility
 - Internet access for live archive and weather-provider searches
-- Access to this GitHub repository. **While it remains private, only authorized GitHub accounts can clone it.**
+- Internet access to the public GitHub repository; no owner credentials are needed for public source cloning.
 - A **new** DEADBYTE installation. The installer is not an updater and deliberately refuses to overwrite an existing app or local evidence vault.
 
 No `sudo` is required. The installer places files under `$HOME/.local/`, using the current user's home directory.
@@ -26,7 +60,7 @@ git clone https://github.com/Hellfire13666/DEADBYTE-DIGITAL-AFTERLIFE.git
 cd DEADBYTE-DIGITAL-AFTERLIFE
 ```
 
-**Private repository note:** GitHub may require existing Git credentials, a credential manager, or a browser-based login. Never put credentials or tokens in a command you share publicly. If Git responds `Repository not found` or `403`, first confirm that the signed-in GitHub account has access. Do not assume the repository is public.
+**Public repository note:** if cloning fails, check the URL and network connectivity. Never put credentials or tokens in a command you share publicly.
 
 ### 02 // INSTALL THE REAPER DECK
 

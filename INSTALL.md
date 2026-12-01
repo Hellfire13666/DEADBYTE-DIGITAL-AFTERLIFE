@@ -28,6 +28,10 @@ deadbyte
 
 If a new terminal cannot find the command, run `export PATH="$HOME/.local/bin:$PATH"` in that terminal. The installer deliberately stops if existing application or vault files are present. Do not delete previous research to force installation.
 
+### 🎮 HOW TO USE // First run
+
+Open your Linux or Ubuntu terminal and type `deadbyte`. When the menu appears, type `01` and press Enter. At the search prompt, type `1906 San Francisco earthquake` and press Enter. Read the returned records. Use the menu to choose another research bay; switch `12` reviews saved sessions and `00` exits. Results depend on provider availability. Research sessions may be saved locally by DEADBYTE.
+
 ### Five beginner recipes
 
 Each recipe starts the same program. Select the indicated switch and enter the suggested input at its prompt. The existing menu documentation identifies these workflows; provider availability varies. These recipes do not request an extra terminal transcript. DEADBYTE may save its own research sessions locally.
